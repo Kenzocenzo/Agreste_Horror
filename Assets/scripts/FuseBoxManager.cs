@@ -65,8 +65,8 @@ public class FuseBoxManager : MonoBehaviour
             fuse.enabled = false;
 
             // Wy³¹cza podœwietlenie outline
-            ObjectHighlight highlight =
-                fuse.GetComponentInChildren<ObjectHighlight>(true);
+            Highlight highlight =
+                fuse.GetComponentInChildren<Highlight>(true);
 
             if (highlight != null)
                 highlight.enabled = false;

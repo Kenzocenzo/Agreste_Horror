@@ -34,7 +34,8 @@ public class DrawerInteraction : MonoBehaviour
 
         activeInteractor = args.interactorObject.transform;
 
-        grabStartControllerZ = activeInteractor.position.z;
+        grabStartControllerZ =
+    transform.parent.InverseTransformPoint(activeInteractor.position).z;
         grabStartDrawerZ = transform.localPosition.z;
     }
 
@@ -48,7 +49,10 @@ public class DrawerInteraction : MonoBehaviour
         if (!isGrabbed)
             return;
 
-        float movement = activeInteractor.position.z - grabStartControllerZ;
+        float controllerZ =
+    transform.parent.InverseTransformPoint(activeInteractor.position).z;
+
+        float movement = controllerZ - grabStartControllerZ;
 
         float newZ = Mathf.Clamp(
             grabStartDrawerZ + movement,
