@@ -3,7 +3,82 @@ guid: 6f631c181259ea04b9b9c8f9d6d92402
 ModelImporter:
   serializedVersion: 24600
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Black
+    second: {fileID: 2100000, guid: e80c531c3079f4e4b9325eba5953f45a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Floor
+    second: {fileID: 2100000, guid: 8f1becec1ea206d498603992f5aafe97, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.001
+    second: {fileID: 2100000, guid: 9e76d410c7a409248b847ccf8395a039, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Metal
+    second: {fileID: 2100000, guid: df548d3371b9da641869875f9964dba2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Sciana
+    second: {fileID: 2100000, guid: 7e15180374dd3ed4d9aff4a7074a736b, type: 2}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: concrete_layers_diff_4k
+    second: {fileID: 2800000, guid: c0f2ac8b6ba71074f92307c781138a01, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: concrete_layers_nor_gl_4k
+    second: {fileID: 2800000, guid: 3fb51094766831346a1d2cd77a563166, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: concrete_layers_rough_4k
+    second: {fileID: 2800000, guid: 447884d80c9d4974cabda5afd6e8157b, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: rusty_metal_04_diff_4k
+    second: {fileID: 2800000, guid: 46eea04a26f687d4aaa3a11e6a2e9951, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: rusty_metal_04_metal_4k
+    second: {fileID: 2800000, guid: 3c0293f3de8fc18418a4479b826c3110, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: rusty_metal_04_nor_gl_4k
+    second: {fileID: 2800000, guid: aa94048506144304cae01a878f84eb5f, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: rusty_metal_04_rough_4k
+    second: {fileID: 2800000, guid: 29e928c2e70baf24896d5ec7e48a138e, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: worn_tile_floor_diff_4k
+    second: {fileID: 2800000, guid: 75275c54fc5a9dd4e84d42c0564cb848, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: worn_tile_floor_nor_gl_4k
+    second: {fileID: 2800000, guid: ef446f75bc71e8e4980522fc6176e504, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: worn_tile_floor_rough_4k
+    second: {fileID: 2800000, guid: 8996b5315e05385408e32e81ac7d6e85, type: 3}
   materials:
     materialImportMode: 2
     materialName: 0
